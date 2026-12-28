@@ -1,1 +1,96 @@
-
+ID   KAI5681329; SV 1; linear; genomic DNA; WGS; PLN; 1575 BP.
+XX
+PA   JAMLDZ010000001.1
+XX
+PR   Project:PRJNA841429;
+XX
+DT   01-AUG-2022 (Created)
+DT   01-AUG-2022 (Last updated)
+XX
+DE   Catharanthus roseus hypothetical protein
+XX
+KW   WGS.
+XX
+OS   Catharanthus roseus
+OC   Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta;
+OC   Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae;
+OC   asterids; lamiids; Gentianales; Apocynaceae; Rauvolfioideae; Vinceae;
+OC   Catharanthinae; Catharanthus.
+XX
+RN   [1]
+RA   Sun S., Li Y., Sun C.;
+RT   "Single-cell RNA sequencing provides a high-resolution roadmap for
+RT   understanding the multicellular compartmentation of secondary metabolism";
+RL   Unpublished.
+XX
+RN   [2]
+RA   Sun S., Li Y., Sun C.;
+RT   ;
+RL   Submitted (26-MAY-2022) to the INSDC.
+RL   Key Lab of Chinese Medicine Resources Conservation, IMPLAD, Malianwa Road
+RL   No. 151, Beijing 100193, China
+XX
+DR   MD5; cb99e6123081d73e7baee330d980af6d.
+DR   BioSample; SAMN28593743.
+XX
+FH   Key             Location/Qualifiers
+FH
+FT   source          1..1575
+FT                   /organism="Catharanthus roseus"
+FT                   /isolate="sample1"
+FT                   /mol_type="genomic DNA"
+FT                   /dev_stage="young leaves"
+FT                   /tissue_type="leaf"
+FT                   /note="linkage_group: LG01"
+FT                   /db_xref="taxon:4058"
+FT                   /submitter_seqid="LG01"
+FT                   /geo_loc_name=China: Beijing
+FT   CDS             join(JAMLDZ010000001.1:25413036..25413321,
+FT                   JAMLDZ010000001.1:25414285..25414508,
+FT                   JAMLDZ010000001.1:25414805..25415049,
+FT                   JAMLDZ010000001.1:25415136..25415523,
+FT                   JAMLDZ010000001.1:25415648..25416079)
+FT                   /codon_start=1
+FT                   /locus_tag="M9H77_02556"
+FT                   /product="hypothetical protein"
+FT                   /protein_id="KAI5681329.1"
+FT                   /translation="MEMDMYTIRKAIAATIFALVVAWAWRVLDWAWFTPKRIEKRLRQQ
+FT                   GFRGNPYRFLVGDVKESGKMHQEALSKPMEFNNDIVPRLMPHINHTINTYGGNSFTWMG
+FT                   RIPRIHVMEPELIKEVLTHSSKYQKNFDVHNPLVKFLLTGVGSFEGAKWSKHRRIISPA
+FT                   FTLEKLKSMLPAFAICYHDMLTKWEKIAEKQGSHEIDIFPTFDVLTSDVISKVAFGSTY
+FT                   EEGGKIFRLLKELMDLTIDCMRDVYIPGWSYLPTKRNKRMKEINKEITDMLRFIINKRM
+FT                   KALKAGEPGEDDLLGVLLESNIQEIQKQGNKKDGGMSINDVIEECKLFYFAGQETTGVL
+FT                   LTWTTILLSKHPEWQERAREEVLQAFGKNKPEFERLNHLKYVSMILYEVLRLYPPVIDL
+FT                   TKIVHEDTKLGPYTIPAGTQVMLPTVMLHREKSIWGEDATEFNPMRFADGVANATKNNV
+FT                   TYLPFSWGPRVCLGQNFALLQAKLGLAMILQRFTFDVAPSYVHAPFTILTVQPQFGSHV
+FT                   IYKKLES"
+XX
+SQ   Sequence 1575 BP; 500 A; 301 C; 356 G; 418 T; 0 other;
+     atggagatgg atatgtatac cattagaaag gcaattgctg ccactatttt tgcattggta        60
+     gtggcttggg catggagagt gttggattgg gcatggttta ctcctaagag gatcgagaaa       120
+     cgtctaaggc agcaaggttt tagaggaaat ccttatagat tcttggttgg agatgttaag       180
+     gagagtggaa aaatgcatca agaagccttg tctaaaccca tggagttcaa caatgatatt       240
+     gttcctcgcc tcatgccaca tattaaccac accatcaata cctacggtgg gaattccttt       300
+     acatggatgg gaaggattcc aagaattcat gttatggaac ctgaacttat taaggaagta       360
+     ttgacccact caagcaaata ccaaaagaac tttgatgttc acaaccccct tgttaagttc       420
+     cttctcactg gagttggaag ctttgagggt gcaaaatggt caaaacacag aagaattatt       480
+     tcccctgcct tcacccttga gaaactaaag tcaatgctgc cggcttttgc catatgctac       540
+     catgacatgt tgaccaaatg ggagaaaata gctgaaaaac aaggatccca tgaaattgat       600
+     atcttcccca cgtttgatgt tttaacaagt gatgtgattt caaaagttgc atttggtagc       660
+     acatatgaag aaggaggcaa aatcttccga ttattgaaag aactcatgga tctcacaatt       720
+     gactgcatga gagatgtcta cattccagga tggagctact tgccaaccaa gaggaacaag       780
+     aggatgaaag aaattaacaa agagatcaca gatatgctaa ggttcatcat caacaagaga       840
+     atgaaggcct tgaaggctgg agagccaggt gaggatgact tgctaggagt attgttggaa       900
+     tcaaacattc aagaaattca aaagcaagga aacaagaagg atggtggaat gtccatcaat       960
+     gatgtaattg aggagtgcaa attgttctac tttgctggtc aggaaaccac tggagttttg      1020
+     ctgacatgga ccaccatctt attgagcaag caccctgagt ggcaagagcg agctagagaa      1080
+     gaagttctcc aagcctttgg caagaataaa cctgaatttg aacgcttaaa tcacctcaaa      1140
+     tatgtgtcta tgatcttgta cgaggttcta aggttgtacc caccagtgat tgatctaacc      1200
+     aagattgtcc acgaggacac aaagttaggt ccgtacacaa ttcctgcagg aacacaagtg      1260
+     atgttgccaa cagtaatgct tcacagagag aagagcattt ggggagaaga tgcaacagaa      1320
+     ttcaacccaa tgagatttgc tgatggagtt gccaatgcaa ccaagaacaa tgtcacatat      1380
+     ttgccattca gttggggacc tagggtttgt cttggccaaa actttgcact tctgcaagca      1440
+     aaattaggat tggcaatgat tttacaacgc ttcacgtttg atgttgctcc atcctatgtt      1500
+     catgctcctt ttaccattct cacagttcaa ccccagtttg gttctcatgt catctacaag      1560
+     aagcttgaga gttag                                                       1575
+//
