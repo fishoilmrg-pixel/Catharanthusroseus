@@ -1,24 +1,29 @@
-# Catharanthus roseus Gene Repository
+# # Catharanthus roseus Sequence Repository
 
-This repository stores annotated gene sequence files for *Catharanthus roseus* (Madagascar periwinkle / *Vinca rosea*) for academic study and bioinformatics analysis.
+This repository holds a Whole-Genome Shotgun (WGS) sequence record and documentation for *Catharanthus roseus* (Madagascar periwinkle) for coursework and reference.
 
 ## Objectives
-- Collect, organize, and preserve reference gene sequence files for *Catharanthus roseus* in standard bioinformatics formats (`.embl`).
-- Provide clear documentation so classmates, instructors, and researchers can easily locate and reuse the sequences.
-- Support reproducible sequence analysis and future annotation updates.
+- Preserve and document the `KAI5681329` EMBL-format record from *Catharanthus roseus* genomic DNA.
+- Keep accession metadata, source context, and basic handling rules easy to find.
+- Support reproducible review and future updates without losing provenance.
+
+## Record Summary (`data/KAI5681329.embl`)
+- **Accession / Version:** `KAI5681329` (SV 1), linear genomic DNA (WGS), 1,575 bp.
+- **Product / Locus:** Hypothetical protein (`protein_id="KAI5681329.1"`, `locus_tag="M9H77_02556"`), 5-exon `join` CDS on linkage group `LG01` (refers to `JAMLDZ010000001.1`).
+- **Sample & Project:** Young leaf tissue (`sample1`), BioSample `SAMN28593743`, BioProject `PRJNA841429` (INSDC submission by Sun S., Li Y., and Sun C., 2022).
 
 ## Guidelines
-- **File format:** Upload sequence files in standard `.embl` format inside the `data/` folder and name them using their official accession ID (for example, `KAI5681329.embl`).
-- **Commit messages:** Whenever you add or edit a file, write a short, clear message describing the change (for example, `Add gene sequence KAI5681329.embl`).
-- **Data integrity:** Do not modify raw sequence data directly without documenting the reason in the commit message.
-- **Usage & citation:** Keep original accession numbers intact when referencing these files in reports or analyses.
+- **File format:** Store sequence records as `.embl` inside `data/` using their accession ID (for example, `KAI5681329.embl`).
+- **Commit messages:** Use short, descriptive messages when adding or editing files.
+- **Data integrity:** Do not alter sequence or feature lines silently; note any changes in the commit message and keep accession IDs intact in citations.
 
 ## Repository Contents
 | File / Folder | Description |
 | :--- | :--- |
-| `data/` | Folder containing annotated gene sequence files in EMBL format (including `KAI5681329.embl`). |
-| `README.md` | Project overview, objectives, and repository guidelines. |
+| `data/KAI5681329.embl` | EMBL-format WGS record and CDS translation for `KAI5681329`. |
+| `README.md` | Overview, record metadata, objectives, and guidelines. |
 
 ## How to Use
-1. Open the `data/` folder and click on a `.embl` file to view its metadata and sequence.
-2. To download a file, open it and click the **Download raw file** icon in the top-right corner of the file viewer.
+1. Open `data/KAI5681329.embl` to inspect feature qualifiers (`FT`) and the nucleotide block (`SQ`).
+2. Use **Raw** or the download icon in the file viewer to save a local copy.
+3.
